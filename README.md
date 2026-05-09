@@ -14,8 +14,15 @@ Built for the Eulerity Backend Engineering Intern Take-Home Assessment.
 - **Java 17** (or higher) must be installed.
 - No external database or build tool installation is required (uses in-memory H2 database and the included Gradle wrapper).
 
-## How to Run
 
+
+## How to Run
+1. **Java 17**: Ensure you have Java 17 or higher installed (`java -version`).
+2. **Clone the Repo**: 
+   ```bash
+   git clone https://github.com/jackb-22/Eulerity-Task-Manager.git
+   cd Eulerity
+   
 You can build and start this project with a single command from the root directory:
 
 ```bash
